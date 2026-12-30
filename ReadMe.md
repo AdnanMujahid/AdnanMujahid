@@ -1,12 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00d9ff&height=220&section=header&text=Adnan%20Mujahid&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Flutter%20Developer%20%7C%20Software%20Engineer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="header" />
+<img src="assets/hero.svg" width="100%" alt="Adnan Mujahid, Flutter Developer and Software Engineer" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=00D9FF&center=true&vCenter=true&width=640&lines=Flutter+%C2%B7+Firebase+%C2%B7+Node.js;Building+scalable+mobile+apps;Apps+live+on+Google+Play;Open+to+freelance+projects" alt="Typing SVG" />
-</a>
-
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=700&lines=Flutter+%C2%B7+Firebase+%C2%B7+Node.js;Building+scalable+mobile+apps;Apps+live+on+Google+Play;Open+to+freelance+projects" alt="Flutter, Firebase, Node.js. Open to freelance projects" />
 
 ![Profile Views](https://komarev.com/ghpvc/?username=AdnanMujahid&label=Profile%20Views&color=00d9ff&style=flat-square)
 ![Followers](https://img.shields.io/github/followers/AdnanMujahid?label=Followers&style=flat-square&color=302b63&logo=github)
@@ -15,9 +11,9 @@
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 👨‍💻 About Me
+## <img src="assets/about.svg" width="70%" alt="About Me" />
 
 I'm a **Flutter developer** based in Islamabad with a BS in Software Engineering (IIUI, 2025). I design and ship cross-platform apps with clean architecture, solid Firebase foundations, and custom Node.js backends. I work as a full-time freelancer and have published **5+ apps on Google Play**.
 
@@ -41,48 +37,16 @@ class AdnanMujahid extends Developer {
 }
 ```
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 🚀 Featured Work
+## <img src="assets/work.svg" width="70%" alt="Featured Work" />
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🚚 Load Souq
-A freight logistics marketplace, **live on Google Play**, with a companion admin app.
-
-`Flutter` `Firebase` `Riverpod`
-
-</td>
-<td width="50%" valign="top">
-
-### 🎮 Multiplayer Tic-Tac-Toe
-Real-time Flutter game backed by a Socket.IO server.
-
-`Flutter` `Node.js` `Express` `Socket.IO` `MongoDB`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔐 Auth REST API
-JWT authentication and admin middleware, built as a reusable backend starter.
-
-`Node.js` `Express` `MongoDB` `JWT`
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 Portfolio
-A personal portfolio deployed on Vercel.
-
-[**adnanmujahid.vercel.app →**](https://adnanmujahid.vercel.app)
-
-</td>
-</tr>
-</table>
+<p align="center">
+<img src="assets/loadsouq.svg" width="49%" alt="Load Souq: freight logistics marketplace, live on Google Play, with admin app. Flutter, Firebase, Riverpod" />
+<img src="assets/tictactoe.svg" width="49%" alt="Multiplayer Tic-Tac-Toe: Flutter, Node.js, Express, Socket.IO, MongoDB" />
+<img src="assets/auth.svg" width="49%" alt="Auth REST API: Node.js, Express, MongoDB, JWT" />
+<a href="https://adnanmujahid.vercel.app"><img src="assets/portfolio.svg" width="49%" alt="Portfolio: adnanmujahid.vercel.app" /></a>
+</p>
 
 <div align="center">
 
@@ -90,9 +54,9 @@ A personal portfolio deployed on Vercel.
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 🛠️ Tech Arsenal
+## <img src="assets/tech.svg" width="70%" alt="Tech Arsenal" />
 
 <div align="center">
 
@@ -109,11 +73,11 @@ A personal portfolio deployed on Vercel.
 ![GetX](https://img.shields.io/badge/GetX-8A2BE2?style=for-the-badge&logo=flutter&logoColor=white)
 ![Bloc](https://img.shields.io/badge/Bloc-1389FD?style=for-the-badge&logo=flutter&logoColor=white)
 ![GoRouter](https://img.shields.io/badge/GoRouter-0175C2?style=for-the-badge&logo=flutter&logoColor=white)
-![Clean Architecture](https://img.shields.io/badge/MVVM%20%2F%20Clean-333?style=for-the-badge)
+![Clean Architecture](https://img.shields.io/badge/MVVM%20%2F%20Clean-333333?style=for-the-badge&logo=flutter&logoColor=white)
 
 **☁️ Backend & Databases**
 
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Firebase](https://img.shields.io/badge/Firebase-B8860B?style=for-the-badge&logo=firebase&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
@@ -138,32 +102,16 @@ A personal portfolio deployed on Vercel.
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 🤝 Let's Work Together
+## <img src="assets/team.svg" width="70%" alt="Let's Work Together" />
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 💼 I can help with
-- 📱 Flutter apps for Android, iOS & web
-- 🔥 Firebase auth, Firestore & push notifications
-- 👥 Role-based apps and admin panels
-- 🔌 REST API design and integration
-
-</td>
-<td width="50%" valign="top">
-
-### 💬 Ask me about
-- Flutter & Dart best practices
-- Riverpod / GetX state management
-- Multi-role app architecture
-- Firebase security (App Check, rules)
-
-</td>
-</tr>
-</table>
+| 💼 I can help with | 💬 Ask me about |
+|---|---|
+| 📱 Flutter apps for Android, iOS & web | Flutter & Dart best practices |
+| 🔥 Firebase auth, Firestore & push notifications | Riverpod / GetX state management |
+| 👥 Role-based apps and admin panels | Multi-role app architecture |
+| 🔌 REST API design and integration | Firebase security (App Check, rules) |
 
 <div align="center">
 
@@ -173,29 +121,23 @@ A personal portfolio deployed on Vercel.
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=AdnanMujahid&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00d9ff&icon_color=00d9ff&cache_seconds=86400" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdnanMujahid&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00d9ff&cache_seconds=86400" alt="Top Languages" />
-
-<img src="https://nirzak-streak-stats.vercel.app/?user=AdnanMujahid&theme=tokyonight&hide_border=true&background=0f0c29&ring=00d9ff&fire=ff6b6b&currStreakLabel=00d9ff" alt="Streak Stats" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AdnanMujahid&bg_color=0f0c29&color=00d9ff&line=00d9ff&point=ffffff&area_color=302b63&area=true&hide_border=true&custom_title=Contribution%20Graph" alt="Activity Graph" />
-
-</div>
-
----
+## <img src="assets/stats.svg" width="70%" alt="GitHub Stats" />
 
 <div align="center">
+
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=AdnanMujahid&show_icons=true&icon_color=00d9ff&theme=tokyonight&hide_border=true&bg_color=07061a&title_color=00d9ff&cache_seconds=86400" alt="GitHub Stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdnanMujahid&layout=compact&theme=tokyonight&hide_border=true&bg_color=07061a&title_color=00d9ff&cache_seconds=86400" alt="Top Languages" />
+
+<img src="https://nirzak-streak-stats.vercel.app/?user=AdnanMujahid&theme=tokyonight&hide_border=true&background=07061a&ring=00d9ff&fire=ff6b6b&currStreakLabel=00d9ff" alt="Streak Stats" />
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 *"The only way to do great work is to love what you do." — Steve Jobs*
 
 **⭐ If you like what I build, consider starring a repo!**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,50:302b63,100:0f0c29&height=120&section=footer" width="100%" alt="footer" />
 
 </div>
